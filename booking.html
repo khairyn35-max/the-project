@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trip Booking Page</title>
+    <style>
+        body {
+            background-color: beige; 
+            color: saddlebrown;
+            text-align: center;
+        }
+
+        h1 {
+            color: sienna;
+        }
+
+        form {
+            background-color: white;
+            width: 600px;
+            border: 2px solid tan;
+            display: inline-block;
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-left: 20px;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="tel"],
+        input[type="number"] {
+            width: 80%;
+            border: 1px solid tan;
+            margin-left: 20px;
+        }
+
+        .section-container {
+            margin-left: 20px;
+        }
+
+        .submit-container {
+            text-align: center;
+        }
+
+        input[type="submit"] {
+            background-color: tan;
+            color: white;
+            width: 180px;
+            height: 45px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="reset"] {
+            background-color: #d2b48c;
+            color: white;
+            width: 180px;
+            height: 45px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .link-container {
+            width: 600px;
+            display: inline-block;
+            text-align: right;
+            margin-top: 10px;
+        }
+
+        .link-container a {
+            color: saddlebrown;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link-container a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Book Your Ticket</h1>
+
+    <form action="home.html">
+        <br>
+        <label>Full Name:</label>
+        <input type="text" name="fullname">
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" name="email">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone">
+        <br><br>
+
+        <label>Number of Tickets:</label>
+        <input type="number" name="tickets" min="1">
+        <br><br>
+
+        <div class="section-container">
+            <p><b>Gender:</b></p>
+            <input type="radio" name="gender" value="male">
+            <label style="display:inline; margin-left: 0;">Male</label>
+            <input type="radio" name="gender" value="female" style="margin-left: 20px;">
+            <label style="display:inline; margin-left: 0;">Female</label>
+        </div>
+        <br>
+
+        <div class="section-container">
+            <p><b>Select Trips:</b></p>
+            <input type="checkbox" name="trip1" value="Pyramids">
+            <label style="display:inline; margin-left: 0;">The Pyramids</label><br>
+            
+            <input type="checkbox" name="trip2" value="Luxor">
+            <label style="display:inline; margin-left: 0;">Luxor Temples</label><br>
+            
+            <input type="checkbox" name="trip3" value="Dahab">
+            <label style="display:inline; margin-left: 0;">Dahab City</label>
+        </div>
+
+        <br><br>
+        <div class="submit-container">
+            <input type="reset" value="Reset & Start Over">
+            <input type="submit" value="Submit Booking">
+        </div>
+        <br><br>
+    </form>
+
+    <br>
+    <div class="link-container">
+        <a href="about_our_team.html">About Our Team</a>
+    </div>
+
+</body>
+</html>
